@@ -1,0 +1,6 @@
+{
+  "name": "NovaSerrana Shoes & Marketplace",
+  "description": "Marketplace e polo calçadista de Nova Serrana - MG com modo vendedor, comprador, vídeos ao vivo, rastreamento de pedidos e modo desenvolvedor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
